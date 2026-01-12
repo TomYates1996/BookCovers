@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="cover.css">
+<style>html, body {
+  margin: 0;
+  width: 1600px;
+  height: 2560px;
+}
+
+.cover {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: black;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0px;
+}
+
+.genre-section {
+    display: flex;
+    background-color: black;
+    width: 100%;
+    height: 16%;
+    border-bottom: 30px solid orange;
+    justify-content: center;
+    align-items: center;
+}
+
+.genre {
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+.image-container {
+    display: flex;
+    height: 50%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+}
+
+.image {
+    display: flex;
+    height: 100%;
+}
+
+.white-stripe {
+    display: flex;
+    width: 100%;
+    height: 6%;
+    background-color: #ffffff;
+}
+
+.content {
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+    color: white;
+    font-size: 50px;
+    text-transform: uppercase;
+    gap: 10px;
+}
+</style></head>
+<body>
+  <div class="cover">
+    <div class="genre-section">
+      <p class="genre">Cat</p>
+    </div>
+    <div class="image-container">
+      <img class="image" src="file:///C:/Users/Tom/datascience/pycharm_projects/bookcovers/uploads/ddadfdac-83d2-42fb-b081-97b9ddf96fab.jpg">
+    </div>
+    <span class="white-stripe"></span>
+    <div class="content">
+      <h1 class="title">Cats On Ice</h1>
+      <div class="author">Billiam Tyson</div>
+    </div>
+  </div>
+</body>
+</html>

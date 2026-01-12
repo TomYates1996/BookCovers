@@ -1,0 +1,31 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #111;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.cover-form {
+  background: #1a1a1a;
+  padding: 32px;
+  border-radius: 8px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cover-form input,
+.cover-form button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+.cover-form button {
+  background: white;
+  border: none;
+  cursor: pointer;
+}

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='form.css') }}">
+  </head>
+  <body>
+    <form method="POST" enctype="multipart/form-data" class="cover-form">
+      <input name="genre" placeholder="Genre" required>
+      <input name="title" placeholder="Title" required>
+      <input name="author" placeholder="Author" required>
+      <input type="file" name="image" accept="image/*" required>
+      <button type="submit">Generate Cover</button>
+    </form>
+  </body>
+</html>
